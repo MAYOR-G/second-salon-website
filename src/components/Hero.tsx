@@ -41,7 +41,7 @@ export default function Hero() {
           }}
         />
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/30" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/50 to-black/10" />
       </motion.div>
 
       {/* Content */}
